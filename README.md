@@ -17,7 +17,7 @@ La raíz incluye un Dockerfile de producción que reconstruye el código desde l
 - `KEY_VERSION=1`
 - `APP_URL` y `FRONTEND_ORIGIN`: dominio HTTPS de este servicio.
 
-Las variables sensibles se configuran en Railway, nunca en GitHub. La clave de cifrado debe guardarse en un gestor seguro y mantenerse sin cambios; perderla hace irrecuperables los datos cifrados. La recuperación por correo requiere configurar también `BREVO_API_KEY` y `MAIL_FROM`.
+Las variables sensibles se configuran en Railway, nunca en GitHub. La clave de cifrado debe guardarse en un gestor seguro y mantenerse sin cambios; perderla hace irrecuperables los datos cifrados.
 
 ### Salud
 
